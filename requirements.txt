@@ -1,0 +1,16 @@
+# Gmail API
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.111.0
+
+# Groq LLM
+groq>=0.4.0
+
+# CLI Interface
+rich>=13.7.0
+inquirer>=3.2.0
+
+# Utils
+python-dotenv>=1.0.0
+keyring>=24.3.0

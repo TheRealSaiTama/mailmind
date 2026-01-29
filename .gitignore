@@ -1,0 +1,27 @@
+# Credentials and tokens
+credentials.json
+accounts/*.json
+token*.json
+
+# Environment
+.env
+.env.*
+*.pyc
+__pycache__/
+venv/
+.venv/
+env/
+
+# Exports
+exports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
